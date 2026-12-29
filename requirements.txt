@@ -1,0 +1,7 @@
+fonttools[woff]
+numpy
+scipy
+scikit-image
+opencv-python-headless
+pillow
+freetype-py
